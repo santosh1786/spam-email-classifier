@@ -16,6 +16,24 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Results
+
+- Spam Detection pipeline with TF-IDF + ML
+- Achieved ~88% F1-score
+- Preprocessing: tokenization, stopword removal, TF-IDF
+
+## Project Structure
+
+```
+├── main.py
+├── src/
+│   ├── data_loader.py
+│   ├── model.py
+│   └── utils.py
+├── requirements.txt
+└── README.md
+```
+
 ## License
 
 MIT
