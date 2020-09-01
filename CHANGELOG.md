@@ -1,2 +1,3 @@
 - 2020-08-01: Clean up unused imports
 - 2020-08-07: Update .gitignore
+- 2020-09-01: Update dependencies
